@@ -1,0 +1,36 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Build
+/dist/
+/build/
+/out/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Go
+/bin/
+*.exe
+
+# Logs
+*.log
+
+# Secrets
+*.pem
+*.key
+credentials.json
